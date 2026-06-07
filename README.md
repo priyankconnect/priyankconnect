@@ -1,16 +1,33 @@
 ## Hi there 👋
 
-<!--
-**priyankconnect/priyankconnect** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Priyank Goyal
 
-Here are some ideas to get you started:
+Textile and apparel retail professional | PhD Research Scholar | AI for Saree and Textile Classification
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I work at the intersection of traditional Indian textiles, apparel retail, machine learning, and deep learning. My current research focuses on AI-driven saree origin identification using computer vision, transfer learning, graph neural networks, and explainable AI.
+
+## Current Research Focus
+
+- Saree provenance classification
+- Textile image classification
+- CNN, ViT, GCN, GAT and metric learning approaches
+- Visual embeddings and graph-based reasoning for traditional textile knowledge
+- AI applications in apparel retail and merchandising
+
+## Featured Projects
+
+- Saree Classification using ViT + GCN
+- Saree Classification using ViT + GAT
+- Dataset preparation for saree image classification
+- Retail analytics and inventory simulation notebooks
+- Textile education and knowledge resources
+
+## Tools and Skills
+
+Python | Jupyter Notebook | PyTorch | TensorFlow | Pandas | NumPy | Scikit-learn | Computer Vision | Graph Neural Networks | Apparel Retail Analytics
+
+## Research and Writing
+
+I write about textiles, sarees, machine learning, retail analytics, and AI applications in traditional craft knowledge.
+
+Blog: mytextilenotes.blogspot.com
