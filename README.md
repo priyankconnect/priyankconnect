@@ -14,6 +14,11 @@ I work at the intersection of traditional Indian textiles, apparel retail, machi
 - Visual embeddings and graph-based reasoning for traditional textile knowledge
 - AI applications in apparel retail and merchandising
 
+## Featured Research Website
+
+**[Saree Provenance Research Explorer](https://saree-provenance-research.pg2000in.chatgpt.site)**  
+Explore an expert-curated benchmark of 12,436 images across 21 Indian regional and craft-based saree clusters, with searchable dataset summaries, controlled model comparisons, documented confusion relationships, and embedding visualisations.
+
 ## Featured Projects
 
 - Saree Classification using ViT + GCN
